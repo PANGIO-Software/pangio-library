@@ -1,0 +1,65 @@
+$black:  #000000;
+$white:  #FFFFFF;
+$blue:   #2F8FCB;
+$green:  #6CC04A;
+$orange: #F59C1A;
+$gray:   #C0C0C0;
+$red:    #D64545;
+
+$primary:   $blue;
+$secondary: $gray;
+$success:   $green;
+$warning:   $orange;
+$danger:    $red;
+
+$font: 400 normal 18px 'Quicksand', sans-serif;
+
+$el-box-shadow: 0 8px 32px rgba($black, .4);
+$el-border: 3px solid rgba($white, .4);
+$el-backdrop: blur(5px) saturate(180%);
+$el-background: rgba($white, .5);
+$el-border-radius: 10px;
+$el-padding: 10px;
+
+$btn-padding: 8px 16px;
+
+$fm-border: 3px solid rgba($danger, .4);
+$fm-backdrop: blur(5px) saturate(180%);
+$fm-background: rgba($danger, .5);
+
+
+.loading-overlay {
+  background-color: $el-background;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  display: flex;
+  z-index: 9999;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+
+  .loading-circle {
+    box-shadow: inset 0 0 10px $black, 0 0 10px $black;
+    border-top: 10px solid $primary;
+    border-bottom: 10px solid $gray;
+    border-right: 10px solid $gray;
+    border-left: 10px solid $gray;
+    animation: spin 1s linear infinite;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    height: 75px;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
