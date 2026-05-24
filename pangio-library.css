@@ -13,11 +13,11 @@
 }
 .loading-overlay .loading-circle {
   box-shadow: inset 0 0 10px #000000, 0 0 10px #000000;
-  border-top: 10px solid #2F8FCB;
+  animation: spin 1s linear infinite;
   border-bottom: 10px solid #C0C0C0;
   border-right: 10px solid #C0C0C0;
   border-left: 10px solid #C0C0C0;
-  animation: spin 1s linear infinite;
+  border-top: 10px solid #2F8FCB;
   border-radius: 50%;
   aspect-ratio: 1/1;
   height: 75px;
